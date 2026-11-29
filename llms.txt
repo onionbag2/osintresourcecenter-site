@@ -1,0 +1,25 @@
+# OSINT Resource Center
+
+> A tested, searchable directory of 215 OSINT tools, sorted by task and labelled by price. Links are checked by hand.
+
+## Pages
+
+- [Directory](https://osintresourcecenter.com/): all 215 tools with search and filters
+- [People search tools](https://osintresourcecenter.com/people-search): Tested people search tools for finding public info from a name, email address or phone number. Free and paid options, labelled by price and coverage.
+- [Social media and username search tools](https://osintresourcecenter.com/social-media-analysis): Find accounts from a username, search posts across networks, and dig into Reddit, X, Telegram and YouTube. Tested OSINT tools, labelled by price.
+- [Data breach and leak lookup tools](https://osintresourcecenter.com/data-breaches-%26-leaks): Check if an email, username or domain appears in data breaches or infostealer logs. Tested breach lookup tools, free and paid, labelled by price.
+- [Reverse image search and photo verification tools](https://osintresourcecenter.com/image-%26-video-analysis): Reverse image search, EXIF metadata readers and photo forensics tools to find where an image came from and whether it was edited. Tested and labelled by price.
+- [Geolocation, mapping and flight and ship tracking tools](https://osintresourcecenter.com/geolocation-%26-mapping): Find where a photo was taken with maps, satellite and street level imagery and sun position tools, plus flight, ship and vehicle tracking. Tested OSINT tools.
+- [Website and domain investigation tools](https://osintresourcecenter.com/website-%26-domain-analysis): Find who runs a website, see its DNS, subdomains and tech stack, and view old versions of pages. Tested domain and website OSINT tools, labelled by price.
+- [IP address lookup and network investigation tools](https://osintresourcecenter.com/network-%26-ip-information): Look up who owns an IP, roughly where it is, whether it is malicious, and what devices are exposed online. Tested network OSINT tools.
+- [Company lookup and business research tools](https://osintresourcecenter.com/business-information): Find company officers, filings, registered agents, sanctions and offshore links. Tested business research tools for due diligence, labelled by price.
+- [Dark web search and Tor tools](https://osintresourcecenter.com/dark-%26-deep-web-access): Search Tor hidden services, find verified onion links and research darknet leaks safely. Tested dark web OSINT tools, labelled by price.
+- [Surveillance camera and license plate reader maps](https://osintresourcecenter.com/surveillance): Maps of Flock and license plate reader cameras, police surveillance tech by city, and tools for checking your own exposure. Tested and labelled by price.
+- [OSINT frameworks, automation tools and search engines](https://osintresourcecenter.com/general-osint-frameworks): All-in-one OSINT frameworks like Maltego and SpiderFoot, plus search engines and Google dork tools for deeper web searches. Tested and labelled by price.
+- [Crypto tracing and sock puppet tools](https://osintresourcecenter.com/additional-resources): Trace Bitcoin and Ethereum wallets, check addresses against scam reports, and set up separate research identities and email aliases.
+- [Learn OSINT](https://osintresourcecenter.com/community-%26-support): Free OSINT guides, practice challenges, volunteer events and newsletters to learn open source investigation and keep up with new tools.
+- [OSINT tools FAQ](https://osintresourcecenter.com/osint-tools-faq)
+
+## Data
+
+- [tools.json on GitHub](https://github.com/onionbag2/osint-tools): the full list as open data (CC BY 4.0)
