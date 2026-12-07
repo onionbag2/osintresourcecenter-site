@@ -1,10 +1,10 @@
 # OSINT Resource Center
 
-> A tested, searchable directory of 215 OSINT tools, sorted by task and labelled by price. Links are checked by hand.
+> A tested, searchable directory of 218 OSINT tools, sorted by task and labelled by price. Links are checked by hand.
 
 ## Pages
 
-- [Directory](https://osintresourcecenter.com/): all 215 tools with search and filters
+- [Directory](https://osintresourcecenter.com/): all 218 tools with search and filters
 - [People search tools](https://osintresourcecenter.com/people-search): Tested people search tools for finding public info from a name, email address or phone number. Free and paid options, labelled by price and coverage.
 - [Social media and username search tools](https://osintresourcecenter.com/social-media-analysis): Find accounts from a username, search posts across networks, and dig into Reddit, X, Telegram and YouTube. Tested OSINT tools, labelled by price.
 - [Data breach and leak lookup tools](https://osintresourcecenter.com/data-breaches-%26-leaks): Check if an email, username or domain appears in data breaches or infostealer logs. Tested breach lookup tools, free and paid, labelled by price.
