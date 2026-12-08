@@ -8,6 +8,13 @@ a{color:var(--ink)}
 .preview{background:#1d1d1f;color:#fff;font-size:13px;text-align:center;padding:7px 12px}
 .preview b{color:#ffd28a}
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:6px 10px;z-index:9}
+.donate{background:var(--ink);color:#fff;font-size:13.5px}
+.donate .wrap{display:flex;align-items:center;justify-content:center;gap:6px 10px;flex-wrap:wrap;padding-top:7px;padding-bottom:7px}
+.donate b{font-weight:700}
+.donate span,.donate button{flex:none}
+@media (min-width:641px){.donate .wrap{flex-wrap:nowrap}.donate code{flex:0 1 auto;min-width:0}}
+.donate code{font:11px ui-monospace,Menlo,monospace;background:rgba(255,255,255,.12);border-radius:6px;padding:3px 7px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;user-select:all}
+.donate button{font:inherit;font-size:12.5px;border:1px solid #fff;background:#fff;color:var(--ink);border-radius:6px;padding:3px 10px;cursor:pointer}
 header.site{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
 header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;flex-wrap:wrap}
 .brand{font-weight:800;font-size:17px;letter-spacing:-.01em;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:8px}
